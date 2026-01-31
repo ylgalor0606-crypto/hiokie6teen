@@ -1,0 +1,135 @@
+/* GENERAL IMAGE RULE */
+img {
+    width: 100%;
+    max-width: 500px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+/* WRAPPER */
+.wrapper {
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.intro {
+    width: 100%;
+}
+
+/* TEXT BOX */
+
+.boxyy{
+	background-color: maroon;
+	color: bisque;
+	padding:10px;
+	border-radius: 12px;
+	margin:30px;
+	  box-shadow: 0 15px 15px rgba(0,0,0,0.1);
+}
+
+boxyyy{
+	background-color: ivory;
+	color: maroon;
+	padding:10px;
+	border-radius: 12px;
+	margin:30px;
+	  box-shadow: 0 15px 15px rgba(0,0,0,0.1);
+}
+
+.boxy1 {
+    background-color: ivory;
+    text-align: center;
+    padding: 20px;
+    max-width: 670px;
+	height: 550px;
+    margin: 30px auto;
+    border-radius: 12px;
+	  box-shadow: 0 15px 15px rgba(0,0,0,0.1);
+}
+
+.boxy {
+    background-color: ivory;
+    text-align: center;
+    padding: 20px;
+    max-width: 700px;
+    margin: 30px auto;
+    border-radius: 12px;
+	  box-shadow: 0 15px 15px rgba(0,0,0,0.1);
+}
+
+/* MEDIA SECTION (AUDIO + IMAGE) */
+.media-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 40px 0;
+
+}
+
+/* AUDIO PLAYER */
+.audio-player {
+    background: whitesmoke;
+    border-radius: 20px;
+    width: 320px;
+
+}
+
+.audio-player audio {
+    width: 100%;
+    outline: none;
+}
+
+/* GIF CONTAINER */
+.gif-container img {
+    max-width: 500px;
+    height: auto;
+}
+
+/* FUTURE IMAGE CONTAINER (REUSABLE) */
+.image-container img {
+    max-width: 500px;
+    height: auto;
+}
+
+/* REMOVE OLD BROKEN STYLES */
+.container,
+.player,
+.top,
+.bottom {
+    all: unset;
+}
+/* PLAYER CARD (AUDIO + IMAGE AS ONE UNIT) */
+.player-card {
+    width: 500px;
+    border-radius: 20px;
+    overflow: hidden; /* attaches audio + image */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    background: whitesmoke;
+}
+
+/* AUDIO BAR (TOP) */
+.audio-player {
+	display: flex;
+	justify-content: center;
+    padding: 10px;
+    background: whitesmoke;
+    border-bottom: 1px solid #ddd; /* subtle divider */
+	padding: 12px 8px;
+}
+
+.audio-player audio {
+    width: 100%;
+    outline: none;
+	    max-width: 460px; /
+}
+
+/* IMAGE / GIF (BOTTOM) */
+.image-player img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
